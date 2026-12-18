@@ -1,0 +1,68 @@
+filters:
+  and:
+    - file.folder == "Log"
+
+views:
+  - type: table
+    name: All sessions
+    order:
+      - file.name
+      - date
+      - courses
+      - topics
+      - summary
+    sort:
+      - property: date
+        direction: DESC
+
+  - type: table
+    name: ENG 204
+    filters:
+      and:
+        - courses.contains("ENG 204")
+    order:
+      - date
+      - topics
+      - summary
+    sort:
+      - property: date
+        direction: DESC
+
+  - type: table
+    name: ENG 498
+    filters:
+      and:
+        - courses.contains("ENG 498")
+    order:
+      - date
+      - topics
+      - summary
+    sort:
+      - property: date
+        direction: DESC
+
+  - type: table
+    name: ENG 326
+    filters:
+      and:
+        - courses.contains("ENG 326")
+    order:
+      - date
+      - topics
+      - summary
+    sort:
+      - property: date
+        direction: DESC
+
+  - type: table
+    name: ENG 412
+    filters:
+      and:
+        - courses.contains("ENG 412")
+    order:
+      - date
+      - topics
+      - summary
+    sort:
+      - property: date
+        direction: DESC

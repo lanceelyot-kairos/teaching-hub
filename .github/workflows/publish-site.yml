@@ -1,0 +1,21 @@
+# Rebuilds the Teaching Hub website whenever the vault is pushed to GitHub.
+# The build itself lives in the teaching-hub-quartz repo.
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  site:
+    uses: lanceelyot-kairos/teaching-hub-quartz/.github/workflows/build-site.yml@main
