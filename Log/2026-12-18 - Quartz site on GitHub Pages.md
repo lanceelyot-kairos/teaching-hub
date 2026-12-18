@@ -25,3 +25,10 @@ updated: 2026-12-18
 - `publish.css` rules ported to `quartz/styles/custom.scss`. Page titles use the filename, as Publish does.
 - Quartz's link resolver was patched to match Obsidian: folder-relative paths, `../` paths, and duplicate names (two `ENG 498 Home` notes) resolve to the nearest note. A short link never resolves into a different course folder, so a note missing from git shows as a dead link instead of opening another course's same-named note.
 - New site pages only appear after a push. A file in the vault but not in git (the `.gitignore` list) never reaches the site.
+
+## Auto-publish (later the same day)
+
+- Installed Obsidian Git 2.45.0 (`.obsidian/plugins/obsidian-git/`, enabled in `community-plugins.json`): commit and push 5 minutes after the last edit. Lance has to turn off Restricted mode once.
+- Local `.git/hooks/pre-commit` (never pushed): blocks commits from any Mac but Lance's iMac (hardware UUID), and any staged file containing a name in `.git/hooks/student-names.txt` (20 names from the current ENG 204 roster).
+- AGENTS.md: new standing rule and session step 7, so Claude commits and pushes at the end of a session that changed files.
+- The hook's first scan found three already-pushed files with student names (the 2026-12-03 one-pager feedback log and two Certificate FAQ question notes). Added them to `.gitignore`; removing them from the public repo's history needs a force-push Lance approves.

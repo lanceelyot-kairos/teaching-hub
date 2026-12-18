@@ -84,6 +84,12 @@ Embeds work, but only when *both* notes are in the published set; an embed point
 
 This is scoped to Teaching Hub's Publish site only. kb2 has its own separate site and Cyborgs Writing publishes to Substack; neither inherits this reminder.
 
+### GitHub site: commit and push before finishing
+
+(Added 2026-12-18.) The vault is also the public repo `lanceelyot-kairos/teaching-hub`, and every push rebuilds https://lanceelyot-kairos.github.io/teaching-hub/ through Quartz (`~/teaching-hub-quartz`). At the end of any session that changed files in this vault, commit and push (`git add -A && git commit -m "<what changed>" && git push`), then tell Lance it's published. The Obsidian Git plugin also auto-publishes 5 minutes after Lance stops editing, so a push may find nothing left to commit.
+
+The whole repo is public, even folders the site leaves out (`Log/`, `Unpublished/`, and the rest). A local pre-commit hook blocks any commit from a Mac other than Lance's iMac, and any file containing a name from `.git/hooks/student-names.txt`. If it blocks a commit, tell Lance which files and why; never bypass it (`--no-verify`, `ALLOW_OTHER_MAC`) without his say-so. A file that has to keep a student's name goes in `.gitignore`, which keeps it in the vault and off GitHub. Which files the site shows is set in `ignorePatterns` in `~/teaching-hub-quartz/quartz.config.ts`, not here.
+
 ### publish.css
 
 (Added 2026-10-21.) `publish.css` at the vault root styles the Publish site. Page titles, tip callouts (navy panel), and table header tint apply site-wide. The card-grid links table is scoped to `.dashboard` (pages with `cssclasses: [dashboard]`, currently ENG 204 Home); never apply it site-wide, because it would turn schedules and class-plan tables into cards. Remember any site-wide rule hits every course and the Reference Library. The file only changes appearance, never content or links. To roll back, delete or unpublish it.
@@ -197,6 +203,7 @@ This is separate from a course's own decision log, which is a single running fil
 4. Before committing new prose, run `ai-slop-check`.
 5. If you changed anything Obsidian Publish serves, end with the bold Publish reminder.
 6. Write a session log note in `Log/` before finishing.
+7. Commit and push the vault so the GitHub site updates (see "GitHub site: commit and push before finishing").
 
 ### Adding a new course
 

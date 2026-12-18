@@ -1,0 +1,16 @@
+{
+  "commitMessage": "Update site: {{date}}",
+  "autoCommitMessage": "Auto-publish: {{date}}",
+  "autoSaveInterval": 5,
+  "autoBackupAfterFileChange": true,
+  "autoPushInterval": 0,
+  "autoPullInterval": 0,
+  "autoPullOnBoot": false,
+  "disablePush": false,
+  "pullBeforePush": true,
+  "differentIntervalCommitAndPush": false,
+  "syncMethod": "merge",
+  "showStatusBar": true,
+  "showErrorNotices": true,
+  "disablePopupsForNoChanges": true
+}
