@@ -32,3 +32,9 @@ updated: 2026-12-18
 - Local `.git/hooks/pre-commit` (never pushed): blocks commits from any Mac but Lance's iMac (hardware UUID), and any staged file containing a name in `.git/hooks/student-names.txt` (20 names from the current ENG 204 roster).
 - AGENTS.md: new standing rule and session step 7, so Claude commits and pushes at the end of a session that changed files.
 - The hook's first scan found three already-pushed files with student names (the 2026-12-03 one-pager feedback log and two Certificate FAQ question notes). Added them to `.gitignore`; removing them from the public repo's history needs a force-push Lance approves.
+
+## Spring 2027 home page
+
+- `Home.md`: "Find your course" now lists ENG 326, ENG 412 and ENG 498 Kraków (Spring 2027). Fall 2026 courses (ENG 204, ENG 498 Teamship, ENG 498 Internships) moved to a "Past courses" card table, so their links still work.
+- Pipeline test: Obsidian Git made no commit 7 minutes after the edit. The plugin probably isn't loaded yet, since Obsidian was already open when it was installed. Claude pushed the change instead; the site rebuilt and shows it.
+- Still open: the "How this site is built" callout says the site is published with Obsidian Publish, which is no longer the whole story.
