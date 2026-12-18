@@ -4,7 +4,7 @@ type: hub-home
 domain: teaching
 tags: [teaching, home]
 cssclasses: [dashboard]
-updated: 2026-11-24
+updated: 2026-12-18
 ---
 
 # Teaching Hub
@@ -14,17 +14,17 @@ Dr. Lance Cummings · Professional Writing · UNC Wilmington · [Cyborgs Writing
 > [!tip] Find your course
 > | Course | Term | Start here |
 > |---|---|---|
-> | ENG 204: Introduction to Technical Writing and Design | Fall 2026 | **[[ENG 204 Home\|Course dashboard]]** |
-> | ENG 498: Internship Incubator (Teamship) | Fall 2026 | **[[ENG 498 - Teamship/ENG 498 Home\|Course home]]** |
-> | ENG 498: Professional Writing Internship | Fall 2026 | **[[ENG 498 - Internships in Writing/ENG 498 Home\|Course home]]** |
+> | ENG 326: Writing with Artificial Intelligence | Spring 2027 | **[[ENG 326 - Writing with Artificial Intelligence/ENG 326 Home\|Course home]]** |
+> | ENG 412: Writing in Intercultural and Global Contexts | Spring 2027 | **[[ENG 412 - Writing in Intercultural and Global Contexts/ENG 412 Home\|Course home]]** |
+> | ENG 498: Teamship in Kraków | Spring 2027, then Kraków May 11–26 | **[[ENG 498 - Teamship in Krakow/ENG 498 Krakow Home\|Course home]]** |
 
-**Coming in Spring 2027**
+**Past courses (Fall 2026)**
 
 | Course | About |
 |---|---|
-| [[ENG 326 - Writing with Artificial Intelligence/ENG 326 Home\|ENG 326: Writing with Artificial Intelligence]] | How writers work with generative AI tools |
-| [[ENG 412 - Writing in Intercultural and Global Contexts/ENG 412 Home\|ENG 412: Writing in Intercultural and Global Contexts]] | Writing for readers across languages and cultures |
-| [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Home\|ENG 498: Teamship in Kraków]] | Online preparation, then two weeks of internship work in Kraków, Poland (May 11–26, 2027) |
+| [[ENG 204 Home\|ENG 204: Introduction to Technical Writing and Design]] | Purpose statements, case studies, Q&A knowledge bases, and portfolios |
+| [[ENG 498 - Teamship/ENG 498 Home\|ENG 498: Internship Incubator (Teamship)]] | Student teams solving a real problem for a business partner |
+| [[ENG 498 - Internships in Writing/ENG 498 Home\|ENG 498: Professional Writing Internship]] | Internship placements with a portfolio and evaluations |
 
 **[[Reference Library Home|Reference Library]]**: self-contained reference material any course can use
 
