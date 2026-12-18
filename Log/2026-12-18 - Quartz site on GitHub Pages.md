@@ -23,5 +23,5 @@ updated: 2026-12-18
 - Files that name students stay out of git via `.gitignore` (the ENG 204 case study groups note, the ENG 204 Sep 29 class plan, two Log notes, the eight Unpublished/Certificate FAQ files). Remove a line once its names are gone.
 - On the site: only `Home.md`, `Shared/`, course folders, `Reference Library/`. Also left off the site, via Quartz `ignorePatterns`: both `Fall 2026 Syllabus.md`, `Welcome Email Template.md`, all guest-speaker and business-partner transcripts, the three Teamship coaching notes, the Kraków budget, the Ethos Collective proposal.
 - `publish.css` rules ported to `quartz/styles/custom.scss`. Page titles use the filename, as Publish does.
-- Quartz's link resolver was patched to match Obsidian: folder-relative paths, `../` paths, and duplicate names (two `ENG 498 Home` notes) resolve to the nearest note.
+- Quartz's link resolver was patched to match Obsidian: folder-relative paths, `../` paths, and duplicate names (two `ENG 498 Home` notes) resolve to the nearest note. A short link never resolves into a different course folder, so a note missing from git shows as a dead link instead of opening another course's same-named note.
 - New site pages only appear after a push. A file in the vault but not in git (the `.gitignore` list) never reaches the site.
