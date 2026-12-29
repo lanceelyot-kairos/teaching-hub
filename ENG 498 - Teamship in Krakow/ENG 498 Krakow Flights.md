@@ -27,6 +27,8 @@ If you’d like to travel with me to Kraków, look for both Lufthansa flights be
 
 The flight from Raleigh to Frankfurt is overnight. Check both flight numbers and dates before you book.
 
+When comparing routes, look for one stop and about 12–13 hours of total travel time, including the layover. That’s what I booked. A trip longer than 16 hours will probably feel rough, especially on an overnight itinerary.
+
 ## Dr. Cummings’s return on May 27
 
 **Use May 26 when searching for your return flight**, unless you have other plans. The flights below are my itinerary for May 27.
