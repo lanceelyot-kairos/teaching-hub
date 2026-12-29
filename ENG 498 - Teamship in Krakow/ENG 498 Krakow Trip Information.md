@@ -52,6 +52,8 @@ The $500 deposit holds your seat and counts toward the program fee. Seats are fi
 
 Payment plans cover your entire semester balance, not just the program fee. Learn more about [TealPay payment plans](https://uncw.edu/studentaccounts/charges/2022-23/schedules/teal-pay/spring.html). Spring financial aid can cover program costs once it is disbursed. You can also apply for a short-term spring Education Abroad scholarship through the [Education Abroad aid page](https://uncw.edu/international/abroad/aid.html). If you win one after the fee is due, the Cashier's Office refunds you.
 
+See [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Flights|flights to and from Kraków]] for the optional outbound itinerary with Dr. Cummings and the May 26 student return date.
+
 ## Itinerary at a glance
 
 | Dates | Plan |

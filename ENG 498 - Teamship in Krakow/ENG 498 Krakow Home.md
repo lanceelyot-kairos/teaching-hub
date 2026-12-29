@@ -26,6 +26,8 @@ updated: 2026-11-24
 | Course link | What it's for |
 |---|---|
 | [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Trip Information\|Trip information]] | What the fee covers, lodging, billing, itinerary, and travel FAQ |
+| [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Flights\|Flights]] | When to fly and how to join Dr. Cummings on the outbound trip |
+| [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Student Checklist\|Student checklist]] | What to take care of before leaving for Kraków |
 | [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Course Description\|Course description]] | What the program is and how it works |
 | [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Assignments\|Assignments]] | The five assignments, from the pre-trip reflection to the pitch |
 | [[ENG 498 - Teamship in Krakow/ENG 498 Krakow Schedule\|Schedule]] | Spring modules and the day-by-day plan for Kraków |
